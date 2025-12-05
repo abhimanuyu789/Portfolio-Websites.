@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhimanyu - Developer Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="fix">
+            <div class="left">Abhimanyu's portfolio</div>
+            <div class="right">
+                    <a href="#about" class="active">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact-Me</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+
+    </main>
+    <section class="firstSection">
+        <div class="leftSection">
+            Hi, I'm <span class="purple">Abhimanyu</span>
+            <div>and I'm a Frontend Developer</div>
+            <!-- Element to contain animated typing -->
+             <span id="element"></span>
+        </div>
+
+        <div class="rightSection">
+           <div class="pic">
+  <img src="abhi.jpg" alt="Abhimanyu Kumar" class="profile-pic">
+
+  <h2 class="role">Frontend Developer</h2>
+</div>
+        </div>
+
+
+
+    </section>
+    <hr>
+    <!-- About Section: -->
+     <section id="about" class="about-section">
+    <h2>About Me</h2>
+
+    <div class="about-content">
+        <div class="about-text">
+            <h3>Hi, I'm Abhimanyu Kumar</h3>
+            <p>
+                I'm a frontend developer passionate about creating clean, responsive,
+                and user-friendly web interfaces. I enjoy turning ideas into functional
+                designs using modern web technologies. My focus is on writing clean
+                code, solving UI/UX problems, and building websites that look great on
+                every device.
+            </p>
+</section>
+<!-- Skills -->
+ <section id="skills" class="skills-section">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+            <h3>Bootstrap</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+            <h3>Git</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+            <h3>GitHub</h3>
+        </div>
+
+    </div>
+</section>
+<!--  Education Section: -->
+  <section id="education" class="education-section">
+    <h2>Education</h2>
+
+    <div class="edu-container">
+
+        <div class="edu-card">
+            <h3>IIT Patna</h3>
+            <p class="course">B.S in Computer Science & Data Analytics</p>
+            <p class="year">2023-2027</p>
+            <p class="desc">
+                I am currently pursuing my Bachelor's degree at IIT Patna, where I am 
+                learning core computer science concepts, data structures, frontend 
+                development, and modern technologies that strengthen my skills as a 
+                developer.
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- Contact me Section: -->
+ <section>
+     <!--Contact -->
+            <div class="contact">
+                <div class="email">
+                    <h3 class="em">Email</h3>
+                    <a href="mailto:abhimanuyu789@gmail.com" class="value">abhimanuyu789@gmail.com</a>
+                </div>
+                <div class="phone">
+                    <h3 class="em">Phone</h3>
+                    <a href="tel:6201064303" class="value">6201064303</a>
+                </div>
+                <div class="location">
+                    <h3 class="em">location</h3>
+                    <p class="value">Patna</p>
+                </div>
+            </div>
+ </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Web Designer'],
+      typeSpeed: 50,
+    });
+  </script>
+</body>
+</html>
